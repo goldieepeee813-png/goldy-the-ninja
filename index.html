@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Goldyporter’s Neon Ninja</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">GOLDYPORTER’S NEON NINJA</div>
+    <div class="stats">
+      <span id="uiScore">Score: 0</span>
+      <span id="uiBest">Best: —</span>
+      <span id="uiSpeed">Speed: 1.0x</span>
+    </div>
+    <div class="controls">
+      <select id="sound">
+        <option value="on" selected>Sound On</option>
+        <option value="off">Sound Off</option>
+      </select>
+      <button id="pauseBtn" class="btn">Pause</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="leftpad" id="touchControls">
+      <button data-act="jump" class="big">⤒ JUMP</button>
+      <div class="row">
+        <button data-act="slide">⇣ SLIDE</button>
+        <button data-act="slash">⚡ SLASH</button>
+      </div>
+      <div class="hint">PC: ↑ jump (hold for double), ↓ slide, Space slash</div>
+    </aside>
+
+    <section class="stage">
+      <canvas id="game" width="1000" height="480"></canvas>
+    </section>
+  </main>
+
+  <div id="startScreen" class="overlay show">
+    <div class="card">
+      <h1>Goldyporter’s Neon Ninja</h1>
+      <p class="sub">Endless Runner • Glowing Katana</p>
+      <button id="startBtn" class="btn big">Start</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <small>© 2025 goldyporter</small>
+  </footer>
+
+  <script src="game.js"></script>
+</body>
+</html>
